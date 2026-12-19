@@ -4,6 +4,22 @@
 >
 > **Story:** the collection already holds the origin of this line, the NanoNets project that became Graft, and the rebrand to Trail Code, with its centre of gravity moved to shared team memory for coding agents, is exactly our field: what an agent knows, how it got it, and how the next agent inherits it. This fork is the current upstream line; the older snapshot stays untouched as the historical record. Upstream credit: Trail (formerly NanoNets). License: MIT (see LICENSE). The upstream project is documented below.
 
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. Trail Code est une mémoire partagée pour chaque agent de codage d'une équipe, une couche de contexte à apprentissage continu qui donne aux agents une carte du code et les décisions passées de l'équipe, afin que le contexte se compose au lieu de se réinitialiser à chaque session. Trail Code est le successeur de Graft. Nous maintenons ce fork, la ligne amont actuelle, pour évaluer la carte du code, la mémoire des apprentissages d'équipe et la façon dont le contexte est hérité par l'agent suivant. Le crédit du projet revient à Trail et la licence MIT est préservée.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin. Trail Code es una memoria compartida para cada agente de codificación de un equipo, una capa de contexto de aprendizaje continuo que da a los agentes un mapa del código y las decisiones pasadas del equipo, para que el contexto se acumule en lugar de reiniciarse en cada sesión. Trail Code es el sucesor de Graft. Mantenemos este fork, la línea original actual, para evaluar el mapa del código, la memoria de aprendizajes del equipo y cómo el contexto lo hereda el siguiente agente. El crédito del proyecto corresponde a Trail y se conserva la licencia MIT.
+
+### Modifications and sync
+
+Modifications by Ovia Inc are documentation only: the header at the top of this README, expanded on December 19, 2026 with the studio definition and the French and Spanish editions above. No upstream code was changed in this pass, and no fork code was diverged. Sync status at this pass, verified December 19, 2026 by cross-repository compare: diverged, ahead 2 commits and behind upstream by 61 commits. No sync was applied in this pass; a reviewed sync is the recommendation.
+
 ---
 
 <div align="center">
